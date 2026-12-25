@@ -1,4 +1,4 @@
-FROM node:26.11.1-alpine3.24
+FROM node:26.15.1-alpine3.24
 
 WORKDIR /workspace
 
